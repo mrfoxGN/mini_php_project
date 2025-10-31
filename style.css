@@ -1,0 +1,33 @@
+:root {
+  --bg:#0f172a; --panel:#111827; --muted:#94a3b8;
+  --text:#e5e7eb; --accent:#22c55e; --danger:#ef4444; --warn:#f59e0b;
+  --card:#0b1220; --border:#1f2937; --link:#38bdf8;
+}
+*{box-sizing:border-box} body{margin:0;background:linear-gradient(180deg,#0b1220,#0f172a);
+color:var(--text);font-family:system-ui,Segoe UI,Roboto,Ubuntu,Arial,sans-serif}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.flex{display:flex;gap:10px} .between{justify-content:space-between} .center{align-items:center}
+.topbar{background:var(--panel);border-bottom:1px solid var(--border)}
+.logo{margin:0;font-size:20px}
+.nav a{color:var(--text);text-decoration:none;margin:0 8px}
+.nav .btn{background:var(--accent);color:#06230f;padding:6px 10px;border-radius:10px}
+main{padding-top:16px}
+.grid{display:grid;gap:12px}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)} .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid.cols-3{grid-template-columns:1fr}.grid.cols-2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card h3{margin-top:0}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid var(--border);padding:10px;text-align:left}
+.table th{color:var(--muted);font-weight:600}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#1f2937}
+.badge.warn{background:var(--warn);color:#241a02}
+.badge.danger{background:var(--danger);color:#250505}
+.actions a{margin-right:8px}
+input,select,textarea{width:100%;padding:10px;background:#0a1220;color:var(--text);border:1px solid var(--border);border-radius:10px}
+label{display:block;margin:10px 0 6px;color:var(--muted)}
+.btn-primary{background:var(--accent);color:#041a0a;border:none;padding:10px 14px;border-radius:12px;cursor:pointer}
+.btn-danger{background:var(--danger);color:#2a0909;border:none;padding:8px 12px;border-radius:10px;cursor:pointer}
+a.link{color:var(--link)}
+.footer{border-top:1px solid var(--border);padding:18px;text-align:center;color:var(--muted)}
+.stat{font-size:24px;font-weight:700}
